@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            background-color: rgb(242, 229, 229)
+        }
+        .container{
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            height: 100vh;
+        }
+        form{
+            margin-top: 40px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            width: 70vw;
+            height: 60vh;
+            border: 2px solid rgb(16, 197, 25);
+               background-color: rgb(148, 144, 144);
+               border-radius: 16px;
+        }
+        textarea{
+            display: flex;
+            width: 60vw;
+            height: 40vh;
+            padding: 10px;
+            padding-top: 17vh;
+            font-size: 1.2rem;
+            justify-content: center;
+            align-items: center;
+            border: 2px solid rgb(143, 90, 183);
+            text-align: center;
+            background-color: rgb(213, 243, 200);
+            border-radius: 10px;
+
+        }
+        button{
+            padding: 10px 20px;
+            font-size: 16px;
+            cursor: pointer;
+            margin-top: 20px;
+            background-color: rgb(240, 216, 168);
+            width: 200px;
+        }
+        button:hover{
+            background-color: rgb(143, 90, 183);
+            color: rgb(255, 255, 255);
+            transition: 0.3s ease-in-out;
+        }
+        h2{
+            margin-top: 5vh;
+        }
+        span{
+            font-weight: bold;
+          
+            color: #ffffff;
+            background-color: #070707;
+            padding: 5px;
+        }
+        .back{
+            position: absolute;
+            top: 20px;
+            left: 20px;
+            text-decoration: none;
+            color: #ffffff;
+            background-color: #070707;
+            padding: 10px 15px;
+            border-radius: 5px;
+
+        }
+    </style>
+</head>
+<body>
+    <a href="/back" class="back"><- Back</a>
+    <div class="container">
+        <h1>Send a Message feedback</h1>
+        <h2> <span> GUESS MY NAME ALSO..</span></h2>
+    <form action="/message" method="post">
+          <input type="hidden" name="username" value="<%= username %>">
+        <textarea name="message" id="message" placeholder="Enter your message" rows="10" col="10" required></textarea>
+        <button type="submit">Send</button>
+    </form>
+    </div>
+</body>
+</html>
